@@ -1,0 +1,12 @@
+# Read an integer from the user
+count = int(input("Enter a starting number: "))
+
+# Loop until the count goes below 0
+while count >= 0:
+    if count == 0:
+        print("Blast!")
+    else:
+        print(count)
+    
+    # Decrease the counter by 1
+    count -= 1

@@ -1,0 +1,11 @@
+d = {'name': 'Kelly', 'age': 25, 'salary': 8000, 'city': 'New york'}
+keys_to_remove = ['name', 'salary']
+
+# Iterate through the list of keys to remove
+for key in keys_to_remove:
+    # Use pop with None to safely remove the key if it exists
+    d.pop(key, None)
+
+# Print the resulting dictionary
+print("Output =>", d)
+

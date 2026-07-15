@@ -1,0 +1,29 @@
+print("--- Grade Calculator (Type 'exit' to quit) ---")
+
+while True:
+    user_input = input("Enter student's marks: ")
+    
+    # Check if the user wants to stop the program
+    if user_input.lower() == 'exit':
+        print("Exiting program. Goodbye!")
+        break
+        
+    # Convert input to integer for grade checking
+    marks = int(user_input)
+    
+    # Validate that the entry falls within the valid range
+    if marks < 0 or marks > 100:
+        print("Invalid input! Please enter marks between 0 and 100.")
+    # Grade assignment logic
+    elif marks >= 90:
+        print("Grade: A+")
+    elif marks >= 80:
+        print("Grade: A")
+    elif marks >= 70:
+        print("Grade: B")
+    elif marks >= 60:
+        print("Grade: C")
+    elif marks >= 50:
+        print("Grade: D")
+    else:
+        print("Grade: Fail")

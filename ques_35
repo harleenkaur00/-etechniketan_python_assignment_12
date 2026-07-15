@@ -1,0 +1,25 @@
+def extract_w_words(text):
+    # Split the string into individual words
+    words = text.split()
+    
+    # Track unique words in order of appearance
+    unique_words = []
+    
+    for word in words:
+        # Strip common punctuation from the edges of the word
+        clean_word = word.strip(".,!?\"'()[]{}")
+        
+        # Check if the word meets all criteria
+        if len(clean_word) >= 4 and clean_word.lower().startswith('w'):
+            if clean_word not in unique_words:
+                unique_words.append(clean_word)
+                
+    return unique_words
+
+# Example string
+s1 = "How much wood would a woodchuck chuck if a Woodcutter could chuck wood to build a wooden house to woo his wife"
+
+# Get the result
+output = extract_w_words(s1)
+print(output)
+

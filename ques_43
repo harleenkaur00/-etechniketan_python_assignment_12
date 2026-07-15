@@ -1,0 +1,41 @@
+import random
+
+# Display a welcome message to the user
+print("=== Welcome to the Simple Coin Toss Game! ===")
+
+# The program must use a while loop to keep the game running
+while True:
+    
+    # Input validation loop for the user's guess
+    while True:
+        user_guess = input("Guess either 'heads' or 'tails': ").strip().lower()
+        
+        # Validate the input
+        if user_guess == "heads" or user_guess == "tails":
+            break
+        else:
+            print("Error: Invalid input! Please enter exactly 'heads' or 'tails'.")
+
+    # Use the random module to simulate a coin toss
+    coin_options = ["heads", "tails"]
+    toss_result = random.choice(coin_options)
+    
+    # Display the result of the coin toss
+    print(f"\nThe coin landed on: {toss_result}")
+
+    # Check whether the user's guess matches the coin toss result
+    if user_guess == toss_result:
+        print("🎉 You guessed it right!")
+    else:
+        print("😢 Wrong guess!")
+
+    # Ask the user if they want to play again
+    play_again = input("\nDo you want to play again? (yes/no): ").strip().lower()
+    
+    # Control game repeat logic
+    if play_again == "no":
+        print("Thank you for playing! Goodbye!")
+        break
+    elif play_again != "yes":
+        print("Invalid option detected. Exiting the game by default. Goodbye!")
+        break

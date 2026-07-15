@@ -1,0 +1,19 @@
+def count_valid_palindromes(string_list):
+    """
+    Counts how many strings in the list have a length 
+    greater than 2 and are palindromes.
+    """
+    count = 0
+    
+    for string in string_list:
+        # Check if length is greater than 2 and the string matches its reverse
+        if len(string) > 2 and string == string[::-1]:
+            count += 1
+            
+    return count
+
+# Example usage:
+words = ["aba", "xyz", "1991", "a", "racecar", "hello", "to"]
+result = count_valid_palindromes(words)
+
+print(f"Number of valid palindromes: {result}")

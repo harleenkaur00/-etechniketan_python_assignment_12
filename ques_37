@@ -1,0 +1,8 @@
+products = {'soap': 50, 'oil': 200, 'laptop': 60000, 'phone': 25000, 'mouse': 500}
+
+# Find the product key with the maximum price value
+costliest_product = max(products, key=products.get)
+
+# Display the output
+print(f"Output => Costliest product is {costliest_product}.")
+
